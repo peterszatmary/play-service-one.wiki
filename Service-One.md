@@ -11,11 +11,10 @@ You can use this project also standalone or with other two
 - play-service-backend
 - play-main-microservice-arch
 
-### 
 
+### Application.doBigCalculation()
 
 - GET /calculation/big 
-- @controllers.Application.doBigCalculation()
 - does some mocked calculation (return just random number value in some big delay)
 
 ```java
@@ -33,8 +32,10 @@ You can use this project also standalone or with other two
 ```
 
 
+### Application.doSmallCalculation() 
+
+
 - GET /calculation/small 
-- @controllers.Application.doSmallCalculation() 
 - does some mocked calculation (return just random number value in some  small delay)
 
 
@@ -52,8 +53,9 @@ You can use this project also standalone or with other two
     }
 ```
 
+### Application.showRunProperties()
+
 - GET /showRunProperties 
-- @controllers.Application.showRunProperties()
 - shows just run properties, not insteresting for repo purpose
 
 
