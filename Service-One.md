@@ -58,6 +58,7 @@ You can use this project also standalone or with other two
 
 - GET /showRunProperties 
 - shows just run properties, not insteresting for repo purpose
+- got to ```http://localhost:{port here probably 9000}/showRunProperties```
 
 
 
