@@ -16,6 +16,7 @@ You can use this project also standalone or with other two
 
 - GET /calculation/big 
 - does some mocked calculation (return just random number value in some big delay)
+- got to ```http://localhost:{port here probably 9000}/calculation/big ```
 
 ```java
  public F.Promise<Result> doBigCalculation() {
@@ -37,7 +38,7 @@ You can use this project also standalone or with other two
 
 - GET /calculation/small 
 - does some mocked calculation (return just random number value in some  small delay)
-
+- got to ```http://localhost:{port here probably 9000}/calculation/small ```
 
 ```java
  public F.Promise<Result> doSmallCalculation() {
