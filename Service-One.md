@@ -1,6 +1,6 @@
 # Service One
 
-Is Play! application in version 2.4.
+Is [Play!](https://www.playframework.com/) application in version 2.4.
 
 ## Usage
 
@@ -97,6 +97,5 @@ small.delay=2
 ```
 
 As you see you can here change the dellays for calculations and also tell if ends with error or not.
-
 
 
