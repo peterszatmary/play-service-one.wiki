@@ -4,12 +4,12 @@ Is [Play!](https://www.playframework.com/) application in version 2.4.
 
 ## Usage
 
-is used as microservice in [play-main-microservice-arch](https://github.com/peterszatmary/play-main-microservice-arch) project.
+is used as microservice in [play-main-microservice-app](https://github.com/peterszatmary/play-main-microservice-app/wiki/Play!-reactive-microservices-example) project.
 
 You can use this project also standalone or with other two
 
 - [play-service-backend](https://github.com/peterszatmary/play-service-backend)
-- [play-main-microservice-arch](https://github.com/peterszatmary/play-main-microservice-arch)
+- [play-main-microservice-app](https://github.com/peterszatmary/play-main-microservice-app/)
 
 
 ### Application.doBigCalculation()
@@ -99,5 +99,4 @@ small.delay=2
 ```
 
 As you see you can here change the dellays for calculations and also tell if ends with error or not.
-
 
